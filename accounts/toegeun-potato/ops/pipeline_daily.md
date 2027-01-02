@@ -9,7 +9,7 @@
 | 수신 즉시 | 기획 | Claude | Muse 보고, `ops/brand.md`, `ops/experiments.md`, `log/posts.md` | 기획서 `drafts/<id>.plan.md` + 제작 지시 (2절 B) |
 | 기획 후 | 제작 | Codex | 기획서 | `output/<id>/` (카드·캡션·report.md) |
 | 제작 후 | 콘텐츠·브랜드 검수 | Claude | `output/<id>/` | 통과 / 수정 항목 (최대 2회) |
-| 통과 후 | 완성 패키지 전달 (D-37) | Codex (막히면 Claude) | 검수 통과 jpg | GitHub `toegeun-potato-cards/<게시일>_<슬러그>/`에 push → raw 주소 순서대로 @Meta Muse 멘션 + 제목·캡션·대체 텍스트 |
+| 통과 후 | 완성 패키지 전달 (D-37) | Codex (막히면 Claude) | 검수 통과 jpg | GitHub `instagram-automation/<게시일>_<슬러그>/`에 push → raw 주소 순서대로 @Meta Muse 멘션 + 제목·캡션·대체 텍스트 |
 | 18:30 | 게시 | Muse | GitHub raw 주소 + 캡션 (D-37) | 게시 URL, 실제 계정 재확인 |
 | 22:00 | 당일 결과 정리 | Muse → Claude | 수치·댓글·DM | `reports/daily/YYYY-MM-DD.md` |
 | 일요일 | 주간 분석·개선 제안 | Muse → Claude | 주간 수치 | `reports/weekly/`, `ops/experiments.md` 가설 갱신 |
@@ -58,7 +58,7 @@
 - 게시: 하루 1개, 기준 18:30 KST (O-08·O-10 종료, V1.0). 예약 활성화는 사용자 승인 대기.
 
 ## 5. 이미지 전달 절차 (D-37)
-1. Claude 최종 검수 통과 jpg만 공개 GitHub `rladydwns2371/toegeun-potato-cards`의 `<게시일>_<슬러그>/` 폴더에 push한다. 담당 Codex, Codex 세션이 막히면 Claude 대행. 커밋 작성자는 `-c user.name=rladydwns2371 -c user.email=144201031+rladydwns2371@users.noreply.github.com`로 지정한다(`toegeun-bot`은 없는 계정이라 기본 프사로 표시됨).
+1. Claude 최종 검수 통과 jpg만 공개 GitHub `rladydwns2371/instagram-automation`의 `<게시일>_<슬러그>/` 폴더에 push한다. 담당 Codex, Codex 세션이 막히면 Claude 대행. 커밋 작성자는 `-c user.name=rladydwns2371 -c user.email=144201031+rladydwns2371@users.noreply.github.com`로 지정한다(`toegeun-bot`은 없는 계정이라 기본 프사로 표시됨).
 2. raw 주소를 카드 순서대로 단톡방에 @Meta Muse 멘션으로 보낸다. 제목·캡션·대체 텍스트를 함께 준다.
 3. Muse는 당일 게시물 여부를 확인하고 게시한 뒤 실제 계정에서 재확인해 URL을 회신한다.
 

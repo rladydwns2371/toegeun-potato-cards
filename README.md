@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rladydwns2371/toegeun-potato-cards/actions/workflows/public-guard.yml"><img src="https://github.com/rladydwns2371/toegeun-potato-cards/actions/workflows/public-guard.yml/badge.svg?branch=main" alt="공개 가드 검사 상태"></a>
+  <a href="https://github.com/rladydwns2371/instagram-automation/actions/workflows/public-guard.yml"><img src="https://github.com/rladydwns2371/instagram-automation/actions/workflows/public-guard.yml/badge.svg?branch=main" alt="공개 가드 검사 상태"></a>
   <a href="https://www.instagram.com/toegeun.potato/"><img src="https://img.shields.io/badge/Instagram-%40toegeun.potato-ECB565" alt="인스타그램 @toegeun.potato"></a>
   <img src="https://img.shields.io/badge/Python-Pillow-2D2F2E" alt="Python, Pillow">
 </p>
