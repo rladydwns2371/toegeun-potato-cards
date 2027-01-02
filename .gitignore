@@ -1,0 +1,14 @@
+# 비밀·개인 설정
+.env
+.env.*
+!.env.example
+.private-terms
+
+# 로컬에만 두는 것
+__pycache__/
+/accounts/*/output/
+/accounts/*/muse/
+/accounts/*/approvals.md
+/accounts/*/assets/fonts/
+/accounts/*/assets/logos/
+/accounts/*/assets/shots/
