@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-21",
+  "source": "muse",
+  "period": { "from": "2026-12-14", "to": "2026-12-20" },
+  "account": {
+    "username": "toegeun.potato",
+    "followers": null
+  },
+  "posts": [
+    {
+      "url": "https://www.instagram.com/p/Dg7fIndGEWj/",
+      "draft_id": "2026-12-14_meeting-action-table",
+      "format": "carousel",
+      "axis": "A",
+      "topic": "회의 메모에서 담당자별 할 일 표 뽑기",
+      "hook_id": "H10",
+      "cover_hook": "회의가 끝났다면 할 일만 표로 뽑아요",
+      "caption_first_line": "회의 메모에서 누가 뭘 맡았는지 다시 찾고 있나요?",
+      "posted_at": "2026-12-14 21:46",
+      "metrics_as_of": "2026-12-21 21:00",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "likes": null,
+        "comments": null,
+        "saves": null,
+        "shares": null,
+        "profile_visits": null,
+        "follows": null
+      },
+      "comment_classes": {
+        "ab_vote": { "A": null, "B": null },
+        "price_question": null,
+        "free_or_paid_question": null,
+        "how_to_question": null,
+        "link_request": null,
+        "topic_request": null,
+        "spam": null
+      },
+      "topic_requests": []
+    }
+  ],
+  "dm_classes": {
+    "question": null,
+    "sponsorship": null,
+    "spam": null,
+    "other": null
+  },
+  "notes": []
+}

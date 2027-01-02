@@ -1,0 +1,5 @@
+#!/bin/sh
+# 공개 전 민감정보 검사. 켜기: git config core.hooksPath .githooks
+PY=python
+"$PY" -c "" 2>/dev/null || PY=python3
+exec "$PY" scripts/public_guard.py --staged
